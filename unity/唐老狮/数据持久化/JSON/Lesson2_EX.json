@@ -1,0 +1,45 @@
+{
+    "name": "Alice",
+    "atk" : 1,
+    "def" : 1,
+    "moveSpeed" : 1.5,
+    "roundSpeed" : 1.0,
+    "weapon" : {
+        "id" : 1,
+        "num" : 1
+    },
+    "listInt" : [1, 2, 3],
+    "itemList" : [
+        {
+            "id" : 1,
+            "num" : 1
+        },
+        {
+            "id" : 2,
+            "num" : 2
+        }
+    ],
+    "itemDic" :{
+        "1" : {
+            "id" : 1,
+            "num" : 1
+        },
+        "2" : {
+            "id" : 2,
+            "num" : 2
+        }
+    },
+    "itemDic2" :{
+        "sword" : {
+            "id" : 1,
+            "num" : 1
+        },
+        "shield" : {
+            "id" : 2,
+            "num" : 2
+        }
+    },
+    "privateInt" : 1,
+    "protectedInt" : 1
+
+}
