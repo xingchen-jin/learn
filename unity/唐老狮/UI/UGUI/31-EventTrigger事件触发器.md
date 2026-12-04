@@ -69,12 +69,12 @@ if (eventData != null) print("鼠标进入 " + eventData.position);
 
 ## 七、注意事项与易错点
 
-|项|说明|
-|---|---|
-|事件拦截|挂载后该对象**拦截所有事件且不向父对象传播**（官方原文提示）|
-|参数类型|拖拽关联方法参数必须是 `BaseEventData`，否则下拉选不到|
-|命名空间|需 `using UnityEngine.EventSystems;`|
-|获取组件|脚本挂父对象时，声明 `public EventTrigger et;` 在 Inspector 拖拽赋值最方便|
+| 项    | 说明                                                       |
+| ---- | -------------------------------------------------------- |
+| 事件拦截 | 挂载后该对象**拦截所有事件且不向父对象传播**（官方原文提示）                         |
+| 参数类型 | 拖拽关联方法参数必须是 `BaseEventData`，否则下拉选不到                      |
+| 命名空间 | 需 `using UnityEngine.EventSystems;`                      |
+| 获取组件 | 脚本挂父对象时，声明 `public EventTrigger et;` 在 Inspector 拖拽赋值最方便 |
 
 ## 八、三大优势
 
