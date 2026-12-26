@@ -36,4 +36,4 @@
 
 ## 已产出笔记（按规则）
 
-4 图片导入概述 · 5 纹理类型设置 · 6 纹理形状设置 · 7 纹理高级设置 · 8 纹理平铺拉伸设置 · 9 纹理平台打包相关设置 · 10 SpriteEditor单图编辑 · 11 SpriteEditor多图编辑 · 13 SpriteRenderer精灵渲染器 · 15 SpriteCreator精灵创造者 · 17 SpriteMask精灵遮罩 · 19 SortingGroup排序分组 · 20 SpriteAtlas精灵图集 · 22 Rigidbody2D刚体 · 23 Collider2D碰撞器 · 25 PhysicsMaterial2D物理材质 · 26 ConstantForce2D恒定力 · 27 AreaEffector2D区域效应器 · 28 BuoyancyEffector2D浮力效应器 · 29 PointEffector2D点效应器
+4 图片导入概述 · 5 纹理类型设置 · 6 纹理形状设置 · 7 纹理高级设置 · 8 纹理平铺拉伸设置 · 9 纹理平台打包相关设置 · 10 SpriteEditor单图编辑 · 11 SpriteEditor多图编辑 · 13 SpriteRenderer精灵渲染器 · 15 SpriteCreator精灵创造者 · 17 SpriteMask精灵遮罩 · 19 SortingGroup排序分组 · 20 SpriteAtlas精灵图集 · 22 Rigidbody2D刚体 · 23 Collider2D碰撞器 · 25 PhysicsMaterial2D物理材质 · 26 ConstantForce2D恒定力 · 27 AreaEffector2D区域效应器 · 28 BuoyancyEffector2D浮力效应器 · 29 PointEffector2D点效应器 · 30 PlatformEffector2D平台效应器 · 31 SurfaceEffector2D表面效应器 · 32 SpriteShapeProfile精灵形状概述文件 · 33 SpriteShapeRenderer和Controller · 34 瓦片资源 · 35 瓦片调色板窗口 · 36 瓦片地图关键脚本和碰撞器 · 37 瓦片地图关键脚本和碰撞器练习题一重要内容 · 38 瓦片地图关键脚本和碰撞器练习题二重要内容 · 40 瓦片地图拓展包新增瓦片类型 · 41 瓦片地图拓展包新增笔刷类型 · 42 瓦片地图代码控制
